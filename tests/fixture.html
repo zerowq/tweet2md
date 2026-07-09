@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>X fixture</title></head>
+<body>
+  <main>
+    <article id="other">
+      <div data-testid="User-Name">Other User\n@other</div>
+      <a href="/other/status/111"><time datetime="2026-07-01T00:00:00.000Z">Jul 1</time></a>
+      <div data-testid="tweetText">错误的推文正文</div>
+    </article>
+    <article id="target">
+      <div data-testid="User-Name"><span>苏乐</span><br><span>@ai_suxiaole</span><br><span>·</span></div>
+      <a href="/ai_suxiaole/status/2074055523024945321"><time datetime="2026-07-06T08:59:00.000Z">Jul 6</time></a>
+      <div data-testid="tweetText">这是 MVP 测试正文。
+第二行内容用于验证 Markdown 换行。</div>
+      <img src="https://pbs.twimg.com/media/HMiDOd5aMAEskwE?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiDHu7bQAAFHEX?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBAvGaEAAScPm?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBCL0acAA5ykq?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBDKCaUAAfw4g?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBEApa0AAL8ip?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBEzia0AAXNPL?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBFzUaUAAuDCp?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBG14bUAE5tYo?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBH6PacAArUaW?format=jpg&amp;name=medium">
+      <img src="https://pbs.twimg.com/media/HMiBGU5bcAEpTRs?format=jpg&amp;name=medium">
+      <!-- duplicate responsive image should be deduplicated by media path -->
+      <img src="https://pbs.twimg.com/media/HMiDOd5aMAEskwE?format=jpg&amp;name=small">
+    </article>
+  </main>
+</body>
+</html>

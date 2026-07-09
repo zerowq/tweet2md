@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+.venv/
+venv/
+env/
+
+.tweet2md-profile/
+.tweet2md-debug/
+tests/out/
+tweets/
+tweet2md_1.py
+
+TEST_OUTPUT.txt
+TEST_REPORT.md
+.DS_Store
